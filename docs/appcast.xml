@@ -14,6 +14,22 @@
 
 
 
+
+    <item>
+      <title>Version 0.1.8 (10)</title>
+      <link>https://log.sobanotes.app/posts/2026-07-22-ambient-sounds-and-anonymous-usage-analytics-added/</link>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://log.sobanotes.app/posts/2026-07-22-ambient-sounds-and-anonymous-usage-analytics-added/</sparkle:releaseNotesLink>
+      <pubDate>Wed, 22 Jul 2026 16:40:19 +0000</pubDate>
+      <enclosure
+        url="https://github.com/dmcgco/soba-releases/releases/download/direct-beta-v0.1.8/Soba-0.1.8-10.dmg"
+        sparkle:edSignature="d/XsHIMCs9D7L4szz6xwOpvtHmN2FbbCkNlvgrJxtOqHF4oZcOkiIXNLPmBVUQPa5jmTP62nGbilHfplRVHwAg=="
+        length="14585456"
+        type="application/octet-stream" />
+    </item>
+
     <item>
       <title>Version 0.1.7 (9)</title>
       <link>https://log.sobanotes.app/posts/2026-05-09-openai-voice-dictation-and-morning-pages-progress/</link>

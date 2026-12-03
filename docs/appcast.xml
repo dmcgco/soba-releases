@@ -15,6 +15,22 @@
 
 
 
+
+    <item>
+      <title>Version 0.1.9 (11)</title>
+      <link>https://log.sobanotes.app/posts/2026-12-03-refined-editor-typography-ai-panel-ux-and-sidebar-navigation/</link>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://log.sobanotes.app/posts/2026-12-03-refined-editor-typography-ai-panel-ux-and-sidebar-navigation/</sparkle:releaseNotesLink>
+      <pubDate>Thu, 03 Dec 2026 20:45:39 +0000</pubDate>
+      <enclosure
+        url="https://github.com/dmcgco/soba-releases/releases/download/direct-beta-v0.1.9/Soba-0.1.9-11.dmg"
+        sparkle:edSignature="9f7gCU6bwY2/BvbtPBCdr91ZMwwk2vRKSqJ+jvNCHm0Vi9FtqZ2JH8FzAWZe4eKNOjy7xc+tTsmLaBuHeWyyDQ=="
+        length="16526532"
+        type="application/octet-stream" />
+    </item>
+
     <item>
       <title>Version 0.1.8 (10)</title>
       <link>https://log.sobanotes.app/posts/2026-07-22-ambient-sounds-and-anonymous-usage-analytics-added/</link>
